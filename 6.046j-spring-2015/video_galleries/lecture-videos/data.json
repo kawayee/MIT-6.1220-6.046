@@ -1,0 +1,834 @@
+
+{
+  "content": "<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-1-course-overview-interval-scheduling/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/2P-yW7LQr08/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 1: Overview, Interval Scheduling</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-2-divide-conquer-convex-hull-median-finding/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/EzeYI7p9MjU/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 2: Divide &amp; Conquer: Convex Hull, Median Finding</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-3-divide-conquer-fft/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/iTMn0Kt18tg/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 3: Divide &amp; Conquer: FFT</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-4-divide-conquer-van-emde-boas-trees/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/hmReJCupbNU/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 4: Divide &amp; Conquer: van Emde Boas Trees</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-5-amortization-amortized-analysis/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/3MpzavN3Mco/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 5: Amortization: Amortized Analysis</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-6-randomization-matrix-multiply-quicksort/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/cNB2lADK3_s/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 6: Randomization: Matrix Multiply, Quicksort</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-7-randomization-skip-lists/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/2g9OSRKJuzM/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 7: Randomization: Skip Lists</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-8-randomization-universal-perfect-hashing/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/z0lJ2k0sl1g/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 8: Randomization: Universal &amp; Perfect Hashing</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-9-augmentation-range-trees/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/xVka6z1hu-I/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 9: Augmentation: Range Trees</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-10-dynamic-programming-advanced-dp/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/Tw1k46ywN6E/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 10: Dynamic Programming: Advanced DP</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-11-dynamic-programming-all-pairs-shortest-paths/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/NzgFUwOaoIw/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 11: Dynamic Programming: All-Pairs Shortest Paths</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-12-greedy-algorithms-minimum-spanning-tree/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/tKwnms5iRBU/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 12: Greedy Algorithms: Minimum Spanning Tree</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-13-incremental-improvement-max-flow-min-cut/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/VYZGlgzr_As/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 13: Incremental Improvement: Max Flow, Min Cut</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-14-incremental-improvement-matching/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/8C_T4iTzPCU/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 14: Incremental Improvement: Matching</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-15-linear-programming-lp-reductions-simplex/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/WwMz2fJwUCg/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 15: Linear Programming: LP, reductions, Simplex</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-16-complexity-p-np-np-completeness-reductions/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/eHZifpgyH_4/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 16: Complexity: P, NP, NP-completeness, Reductions</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-17-complexity-approximation-algorithms/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/MEz1J9wY2iM/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 17: Complexity: Approximation Algorithms</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-18-complexity-fixed-parameter-algorithms/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/4q-jmGrmxKs/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 18: Complexity: Fixed-Parameter Algorithms</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-19-synchronous-distributed-algorithms-symmetry-breaking/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/mUBmcbbJNf4/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 19: Synchronous Distributed Algorithms: Symmetry-Breaking. Shortest-Paths Spanning Trees</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-20-asynchronous-distributed-algorithms-shortest-paths-spanning-trees/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/EQjwWn-WrdI/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 20: Asynchronous Distributed Algorithms: Shortest-Paths Spanning Trees</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-21-cryptography-hash-functions/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/KqqOXndnvic/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 21: Cryptography: Hash Functions</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-22-cryptography-encryption/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/9TNI2wHmaeI/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 22: Cryptography: Encryption</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-23-cache-oblivious-algorithms-medians-matrices/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/CSqbjfCCLrU/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 23: Cache-Oblivious Algorithms: Medians &amp; Matrices</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/lecture-24-cache-oblivious-algorithms-searching-sorting/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/C6EWVBNCxsc/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Lecture 24: Cache-Oblivious Algorithms: Searching &amp; Sorting</h5>\n      </div>\n    </div>\n  </a>\n</div>\n\n\n",
+  "content_type": "video_gallery",
+  "description": "This section provides videos of the course lectures.",
+  "draft": false,
+  "is_media_gallery": true,
+  "iscjklanguage": false,
+  "learning_resource_types": [
+    "Lecture Videos"
+  ],
+  "ocw_type": "CourseSection",
+  "title": "Lecture Videos",
+  "uid": "59a7a862-feb8-5c8b-5250-9910c07728e5",
+  "videos": [
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "196857048",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 1 (PDF) ](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec01) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 1: Overview, Interval Scheduling",
+      "uid": "14102aa0-a874-b7d9-e76b-5de716542363",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec01_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/e2dbe428a4145662ac6e099b0fbf14c4_2P-yW7LQr08.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/2P-yW7LQr08/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/3ef4065ac05ebdca98af43ced4dd028d_2P-yW7LQr08.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, complexity, dynamic programming, greedy heuristic, interval scheduling, introduction",
+        "youtube_id": "2P-yW7LQr08"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "190055547",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 2 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec02) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 2: Divide & Conquer: Convex Hull, Median Finding",
+      "uid": "474792fc-830e-a3c0-2d11-673904612c16",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec02_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/4f2ce382bf595565858246f358677cc7_EzeYI7p9MjU.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/EzeYI7p9MjU/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/461c3f2a75384eaaffce53f66f153a50_EzeYI7p9MjU.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, convex hull, divide-and-conquer, median finding",
+        "youtube_id": "EzeYI7p9MjU"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "190530050",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 3 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec03) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 3: Divide & Conquer: FFT",
+      "uid": "ca589b32-8260-1ed3-431f-87f715da272a",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec03_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/07e6328d8f0d50e7b643e5f2974d41e4_iTMn0Kt18tg.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/iTMn0Kt18tg/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/6c4e79cba85427e3ed99637eed01227f_iTMn0Kt18tg.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, collapsing sample, divide-and-conquer, fast fourier transform, polynomial multiplication, roots of unity",
+        "youtube_id": "iTMn0Kt18tg"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "188495784",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 4 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec04) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 4: Divide & Conquer: van Emde Boas Trees",
+      "uid": "ee3a8f82-c04e-8d31-1c7b-102978bd78a9",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec04_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/0320c487d92e557ab8499475a32a9267_hmReJCupbNU.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/hmReJCupbNU/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/2afff3384e87750b2a409296d47f7891_hmReJCupbNU.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, data structures, network routing, van emde boas tree",
+        "youtube_id": "hmReJCupbNU"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "178930176",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 5 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec05) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 5: Amortization: Amortized Analysis",
+      "uid": "d522e5a8-fc02-a6d3-b59a-2b67eeba3e6f",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec05_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/f341f1524160555586733d8f894b8979_3MpzavN3Mco.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/3MpzavN3Mco/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/c76fdd33125707943f4c9a6556f6295e_3MpzavN3Mco.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "2-3 trees, 6-046j-design-and-analysis-of-algorithms-spring-2015, accoutning method, aggregate method, amortized analysis, binary counter, charging method, potential method, table doubling",
+        "youtube_id": "3MpzavN3Mco"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "192837646",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 6 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec06) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 6: Randomization: Matrix Multiply, Quicksort",
+      "uid": "8484e787-729f-4e73-2109-065f90f0f5d9",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec06_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/f62deae5ca885d2db2efb621e02a92fb_cNB2lADK3_s.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/cNB2lADK3_s/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/c8888f8cb42e1d6e1a2f11f9f71d5d5e_cNB2lADK3_s.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, expected value analysis, matrix multiplication, matrix multiply verification, quicksort, randomized algorithm",
+        "youtube_id": "cNB2lADK3_s"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "191717225",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 7 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec07) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 7: Randomization: Skip Lists",
+      "uid": "3d7b84c9-6854-7fd6-0ae2-be3b9e1e2a77",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec07_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/01c8b880aadb5990989b8d9457bd8dd4_2g9OSRKJuzM.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/2g9OSRKJuzM/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/e8890a718506914d50ebd3dbc444222d_2g9OSRKJuzM.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, randomized insertion, skip list, with high probability bound",
+        "youtube_id": "2g9OSRKJuzM"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "192022087",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 8 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec08) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 8: Randomization: Universal & Perfect Hashing",
+      "uid": "f5041f11-c09b-8737-ac78-6cae5fb98fb9",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec08_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/d36b4c4c9a995e8fab18e4aacc3e0e10_z0lJ2k0sl1g.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/z0lJ2k0sl1g/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/2bdf2d018dd29ed93f84c300b2c95e25_z0lJ2k0sl1g.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, chaining, dictionary, perfect hashing, simple uniform hashing, universal hasing",
+        "youtube_id": "z0lJ2k0sl1g"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "199143350",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 9 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec09) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 9: Augmentation: Range Trees",
+      "uid": "0e16f4f6-df99-82c1-61d3-97610790be88",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec09_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/45f27f0ddc5955e79f3cbfe9e2ee0fa5_xVka6z1hu-I.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/xVka6z1hu-I/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/043caded851c2927fa3cf3bf3957e4e3_xVka6z1hu-I.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, augmentation, easy tree augmentation, finger search tree, range tree",
+        "youtube_id": "xVka6z1hu-I"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "188786747",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 10 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec10) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 10: Dynamic Programming: Advanced DP",
+      "uid": "18a52c47-bbf4-fa4f-805d-67f50ece05de",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec10_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/6d8efa24d8bc5679a28ae6924f42a016_Tw1k46ywN6E.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/Tw1k46ywN6E/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/828e034d5ace10df79e57397124684ca_Tw1k46ywN6E.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, alternating coin game, dynamic programming, longest palindromic sequence, optimal binary search tree",
+        "youtube_id": "Tw1k46ywN6E"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "192376485",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 11 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec11) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 11: Dynamic Programming: All-Pairs Shortest Paths",
+      "uid": "a702195e-8f7d-e0ff-9564-9607f39d2583",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec11_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/520a226d3fa95360a5fce37bdc13ec3a_NzgFUwOaoIw.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/NzgFUwOaoIw/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/dfd49eb1cf655c54359492df821a4203_NzgFUwOaoIw.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, all-pairs shortest paths, difference constraint, dynamic programming, floyd-warshall algorithm, johnson's algorithm, matrix multiplication",
+        "youtube_id": "NzgFUwOaoIw"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "193539637",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 12 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec12) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 12: Greedy Algorithms: Minimum Spanning Tree",
+      "uid": "b09226a5-ff9c-1d4d-f19c-d0dd1145fda4",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec12_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/864729115a5e546188f5d5d2b86c3fa6_tKwnms5iRBU.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/tKwnms5iRBU/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/e93a2f17d5995c3544b4d9522b7b41a7_tKwnms5iRBU.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, greedy algorithm, greedy choice property, kruskal's algorithm, optimal substructure, prim's algorithm",
+        "youtube_id": "tKwnms5iRBU"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "195374204",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 13 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec13) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 13: Incremental Improvement: Max Flow, Min Cut",
+      "uid": "b772acb7-93d5-abd0-aeb9-30864630d4d6",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec13_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/b77dccb515db5896a94852af89eaada2_VYZGlgzr_As.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/VYZGlgzr_As/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/cdc30ec3d4f272b9072e030145948742_VYZGlgzr_As.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, ford fulkerson algorithm, max-flow min-cut algorithm, maximum-flow problem, network flow, residual network",
+        "youtube_id": "VYZGlgzr_As"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "194361375",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 14A (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec14a) are available.\n\nAdditional notes on [Baseball Elimination (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec14b) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 14: Incremental Improvement: Matching",
+      "uid": "d9b44004-b3aa-7ade-f3a4-8f66ca560492",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec14_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/51ad66755d8d5a0380bf704cd53f2177_8C_T4iTzPCU.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/8C_T4iTzPCU/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/b1d4ec314fc893f7fcb93f882f0f09d2_8C_T4iTzPCU.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, edmonds karp algorithm, flow integrality, max-flow min-cut algorithm, network flow",
+        "youtube_id": "8C_T4iTzPCU"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "194161931",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 15 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec15) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 15: Linear Programming: LP, reductions, Simplex",
+      "uid": "384a024b-a2b3-cd02-6f49-bed9647ba8ba",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec15_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/ab5b81952d6f55eda5d14da382216fc1_WwMz2fJwUCg.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/WwMz2fJwUCg/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/d7ca543a0cdf37de9a29f0033bac7d99_WwMz2fJwUCg.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, linear programming, simplex algorithm",
+        "youtube_id": "WwMz2fJwUCg"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "200769413",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 16 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec16) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 16: Complexity: P, NP, NP-completeness, Reductions",
+      "uid": "66adf7af-3671-62d6-bd07-836a1700cd03",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec16_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/166d78260dc15bd1a1660b691ab5ed4f_eHZifpgyH_4.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/eHZifpgyH_4/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/9ccf3a4c0821d97d93073e217880f94d_eHZifpgyH_4.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "3sat, 6-046j-design-and-analysis-of-algorithms-spring-2015, np-complete, np-hard, partition, subset sum",
+        "youtube_id": "eHZifpgyH_4"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "190869857",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 17 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec17) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 17: Complexity: Approximation Algorithms",
+      "uid": "1f087eeb-e86f-abc3-eb50-a5f47537e8e6",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec17_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/6717d1f713d6569295c96ca49534f1a3_MEz1J9wY2iM.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/MEz1J9wY2iM/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/272d4a9d48200af44540305ae9583053_MEz1J9wY2iM.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, approximation algorithm, partition, set cover, vertex cover",
+        "youtube_id": "MEz1J9wY2iM"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "182938312",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 18 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec18) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 18: Complexity: Fixed-Parameter Algorithms",
+      "uid": "cdf85d48-b624-7cbf-f0e7-31844ce445e8",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec18_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/910376eca1255e5b8e4efcd5d8da773b_4q-jmGrmxKs.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/4q-jmGrmxKs/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/b145855395face57d2bdd372c51f91cd_4q-jmGrmxKs.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, fixed-parameter algorithm, fixed-parameter tractability, kernelization, vertex cover",
+        "youtube_id": "4q-jmGrmxKs"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "182801177",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 19 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec19) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 19: Synchronous Distributed Algorithms: Symmetry-Breaking. Shortest-Paths Spanning Trees",
+      "uid": "cc27152a-39ad-f9a6-4c6a-bc3166252a39",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec19_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/e9878959e223527380cbc1415bdf908a_mUBmcbbJNf4.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/mUBmcbbJNf4/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/836cf86687c635e3566e26ab3c852f70_mUBmcbbJNf4.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, distributed algorithm, shortest-paths spanning tree, symmetry-breaking, synchronous distributed algorithm",
+        "youtube_id": "mUBmcbbJNf4"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "169613648",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 20 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec20) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 20: Asynchronous Distributed Algorithms: Shortest-Paths Spanning Trees",
+      "uid": "0e521636-640f-e0d1-69e7-316908d3b369",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec20_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/b2bac6870a8d5213b02e221a4e03f404_EQjwWn-WrdI.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/EQjwWn-WrdI/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/c30f74842b562bc088effca6c0a78c2d_EQjwWn-WrdI.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, asynchronous distributed algorithm, breadth-first spanning tree, distributed algorithm, shortest-paths spanning tree",
+        "youtube_id": "EQjwWn-WrdI"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "193193818",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 21 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec21) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 21: Cryptography: Hash Functions",
+      "uid": "5b809cd6-fee1-7a09-494b-e825238dd22a",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec21_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/02cac47470215e6f8c3fdccc19d1ddbc_KqqOXndnvic.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/KqqOXndnvic/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/23dfd72a9d57cb1a8e385d0671a8d86f_KqqOXndnvic.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, cryptographic function, cryptography, hash function, random oracle model",
+        "youtube_id": "KqqOXndnvic"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "198425466",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 22 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec22) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 22: Cryptography: Encryption",
+      "uid": "d72d5d22-9332-3f30-844d-3efdfdd26f92",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec22_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/4e94887d735957c888dfb463c05e1b9a_9TNI2wHmaeI.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/9TNI2wHmaeI/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/edbe201f06c0e77a874a5f330e65a55a_9TNI2wHmaeI.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, asymmetric key encryption, encryption, graph coloring, key exchange, knapsack problem, np-complete, rsa, symmetric key encryption",
+        "youtube_id": "9TNI2wHmaeI"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "189808273",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 23 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec23) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 23: Cache-Oblivious Algorithms: Medians & Matrices",
+      "uid": "36de4aed-40b6-873c-5a41-30464bacc185",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec23_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/efbb28f8b99f50929f9d321651589329_1409658.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/CSqbjfCCLrU/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/b93568c747321a13d79ef7721be6d50e_1409658.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, cache-oblivious algorithm, cache-oblivious scanning, memory hierarchy",
+        "youtube_id": "CSqbjfCCLrU"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "183612843",
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Lecture Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Lecture Notes",
+      "optional_text": "Notes for [Lecture 24 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_lec24) are available.",
+      "parent_title": "Lecture Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Lecture 24: Cache-Oblivious Algorithms: Searching & Sorting",
+      "uid": "efc8b80e-5095-95eb-8d26-e020f63b3e70",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_lec24_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/3a24c2153f655ecd8a5f23bd19babc17_C6EWVBNCxsc.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/C6EWVBNCxsc/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/ca375002d1545daab813c10dec23fab8_C6EWVBNCxsc.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, cache-oblivious algorithm, cache-oblivious sorting",
+        "youtube_id": "C6EWVBNCxsc"
+      }
+    }
+  ]
+}
+

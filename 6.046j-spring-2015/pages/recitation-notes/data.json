@@ -1,0 +1,16 @@
+
+{
+  "content": "<p><table>\n\n<thead>\n\n<tr>\n\n<th>\n\nREC #\n</th>\n\n<th>\n\nRECITATION NOTES\n</th>\n</p>\n</tr>\n\n<p></thead>\n\n<tr>\n\n<td>\n\n1\n</td>\n\n<td>\n\n<a href=\"../../resources/recitation-1-notes/index.html\">Divide &amp; Conquer: Smarter Interval Scheduling, Master Theorem, Strassen&rsquo;s Algorithm (PDF)</a>\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\n2\n</td>\n\n<td>\n\n<a href=\"../../resources/recitation-2-notes/index.html\">B-trees (PDF)</a>\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\n3\n</td>\n\n<td>\n\n<a href=\"../../resources/recitation-3-notes/index.html\">Amortization: Union-find (PDF)</a>\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\n4\n</td>\n\n<td>\n\n<a href=\"../../resources/recitation-4-notes/index.html\">Randomization: Randomized Median (PDF)</a>\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\n5\n</td>\n\n<td>\n\n<a href=\"../../resources/recitation-5-notes/index.html\">Dynamic Programming: More Examples (PDF)</a>\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\n6\n</td>\n\n<td>\n\n<a href=\"../../resources/recitation-6-notes/index.html\">Greedy Algorithms: More Examples (PDF)</a>\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\n7\n</td>\n\n<td>\n\n<a href=\"../../resources/recitation-7-notes/index.html\">Incremental Improvement: Applications of Network Flow &amp; Matching (PDF)</a>\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\n8\n</td>\n\n<td>\n\n<a href=\"../../resources/recitation-8-notes/index.html\">Complexity: More Reductions (PDF)</a>\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\n9\n</td>\n\n<td>\n\n<a href=\"../../resources/recitation-9-notes/index.html\">Complexity: Approximations (PDF)</a>\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\n10\n</td>\n\n<td>\n\n<a href=\"../../resources/recitation-10-notes/index.html\">More Distributed Algorithms (PDF)</a>\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\n11\n</td>\n\n<td>\n\n<a href=\"../../resources/recitation-11-notes/index.html\">Cryptography: More Primitives (PDF)</a>\n</td>\n</p>\n</tr>\n\n</table>\n\n",
+  "content_type": "page",
+  "description": "This section provides notes from the recitation sessions of the course.",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [
+    "Recitations"
+  ],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "Recitation Notes",
+  "uid": "15d515f8-c4b8-4142-510d-b3da89bcae54"
+}
+

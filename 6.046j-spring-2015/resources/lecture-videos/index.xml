@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Lecture Videos on MIT OpenCourseWare</title>
+    <link>/resources/lecture-videos/</link>
+    <description>Recent content in Lecture Videos on MIT OpenCourseWare</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="/resources/lecture-videos/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lecture 1: Overview, Interval Scheduling</title>
+      <link>/resources/lecture-1-course-overview-interval-scheduling/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-1-course-overview-interval-scheduling/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Devadas gives an overview of the course and introduces an algorithm for optimal interval scheduling.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructor:&lt;/strong&gt; Srinivas Devadas&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 10: Dynamic Programming: Advanced DP</title>
+      <link>/resources/lecture-10-dynamic-programming-advanced-dp/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-10-dynamic-programming-advanced-dp/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Devadas introduces the concept of dynamic programming.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Srinivas Devadas&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 11: Dynamic Programming: All-Pairs Shortest Paths</title>
+      <link>/resources/lecture-11-dynamic-programming-all-pairs-shortest-paths/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-11-dynamic-programming-all-pairs-shortest-paths/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Demaine covers different algorithmic solutions for the All-Pairs Shortest Paths problem.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Erik Demaine&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 12: Greedy Algorithms: Minimum Spanning Tree</title>
+      <link>/resources/lecture-12-greedy-algorithms-minimum-spanning-tree/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-12-greedy-algorithms-minimum-spanning-tree/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Demaine introduces greedy algorithms, which make locally-best choices without regards to the future.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Erik Demaine&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 13: Incremental Improvement: Max Flow, Min Cut</title>
+      <link>/resources/lecture-13-incremental-improvement-max-flow-min-cut/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-13-incremental-improvement-max-flow-min-cut/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Devadas introduces network flow, and the Max Flow, Min Cut algorithm.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Srinivas Devadas&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 14: Incremental Improvement: Matching</title>
+      <link>/resources/lecture-14-incremental-improvement-matching/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-14-incremental-improvement-matching/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Devadas continues with the topic of network flow.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Srinivas Devadas&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 15: Linear Programming: LP, reductions, Simplex</title>
+      <link>/resources/lecture-15-linear-programming-lp-reductions-simplex/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-15-linear-programming-lp-reductions-simplex/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Devadas introduces linear programming.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Srinivas Devadas&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 16: Complexity: P, NP, NP-completeness, Reductions</title>
+      <link>/resources/lecture-16-complexity-p-np-np-completeness-reductions/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-16-complexity-p-np-np-completeness-reductions/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Demaine introduces NP-completeness.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Erik Demaine&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 17: Complexity: Approximation Algorithms</title>
+      <link>/resources/lecture-17-complexity-approximation-algorithms/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-17-complexity-approximation-algorithms/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Devadas introduces approximation algorithms in the context of NP-hard problems.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Srinivas Devadas&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 18: Complexity: Fixed-Parameter Algorithms</title>
+      <link>/resources/lecture-18-complexity-fixed-parameter-algorithms/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-18-complexity-fixed-parameter-algorithms/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Demaine tackles NP-hard problems using fixed-parameter algorithms.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Erik Demaine&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 19: Synchronous Distributed Algorithms: Symmetry-Breaking. Shortest-Paths Spanning Trees</title>
+      <link>/resources/lecture-19-synchronous-distributed-algorithms-symmetry-breaking/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-19-synchronous-distributed-algorithms-symmetry-breaking/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Lynch introduces synchronous distributed algorithms.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Nancy Ann Lynch&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 2: Divide &amp; Conquer: Convex Hull, Median Finding</title>
+      <link>/resources/lecture-2-divide-conquer-convex-hull-median-finding/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-2-divide-conquer-convex-hull-median-finding/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Devadas introduces divide-and-conquer algorithms and problems that can be solved using divide-and-conquer approaches.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructor:&lt;/strong&gt; Srinivas Devadas&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 20: Asynchronous Distributed Algorithms: Shortest-Paths Spanning Trees</title>
+      <link>/resources/lecture-20-asynchronous-distributed-algorithms-shortest-paths-spanning-trees/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-20-asynchronous-distributed-algorithms-shortest-paths-spanning-trees/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Lynch introduces asynchronous distributed algorithms.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Nancy Ann Lynch&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 21: Cryptography: Hash Functions</title>
+      <link>/resources/lecture-21-cryptography-hash-functions/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-21-cryptography-hash-functions/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Devadas covers the basics of cryptography, including desirable properties of cryptographic functions, and their applications to security.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Srinivas Devadas&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 22: Cryptography: Encryption</title>
+      <link>/resources/lecture-22-cryptography-encryption/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-22-cryptography-encryption/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Devadas continues with cryptography, introducing encryption methods.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Srinivas Devadas&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 23: Cache-Oblivious Algorithms: Medians &amp; Matrices</title>
+      <link>/resources/lecture-23-cache-oblivious-algorithms-medians-matrices/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-23-cache-oblivious-algorithms-medians-matrices/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Demaine introduces cache-oblivious algorithms.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Erik Demaine&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 24: Cache-Oblivious Algorithms: Searching &amp; Sorting</title>
+      <link>/resources/lecture-24-cache-oblivious-algorithms-searching-sorting/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-24-cache-oblivious-algorithms-searching-sorting/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Demaine continues with cache-oblivious algorithms, including their applications in searching and sorting.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Erik Demaine&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 3: Divide &amp; Conquer: FFT</title>
+      <link>/resources/lecture-3-divide-conquer-fft/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-3-divide-conquer-fft/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Demaine continues with divide and conquer algorithms, introducing the fast fourier transform.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Erik Demaine&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 4: Divide &amp; Conquer: van Emde Boas Trees</title>
+      <link>/resources/lecture-4-divide-conquer-van-emde-boas-trees/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-4-divide-conquer-van-emde-boas-trees/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Demaine introduces the van Emde Boas Tree data structure and its uses.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Erik Demaine&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 5: Amortization: Amortized Analysis</title>
+      <link>/resources/lecture-5-amortization-amortized-analysis/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-5-amortization-amortized-analysis/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Demaine introduces analysis techniques for data structures, and the implementation of algorithms based on this analysis.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Erik Demaine&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 6: Randomization: Matrix Multiply, Quicksort</title>
+      <link>/resources/lecture-6-randomization-matrix-multiply-quicksort/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-6-randomization-matrix-multiply-quicksort/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Devadas introduces randomized algorithms, looking at solving sorting problems with this new tool.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Srinivas Devadas&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 7: Randomization: Skip Lists</title>
+      <link>/resources/lecture-7-randomization-skip-lists/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-7-randomization-skip-lists/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Devadas continues with randomization, introducing skip lists as a randomized data structure.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Srinivas Devadas&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 8: Randomization: Universal &amp; Perfect Hashing</title>
+      <link>/resources/lecture-8-randomization-universal-perfect-hashing/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-8-randomization-universal-perfect-hashing/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Demaine reviews hashing in the context of randomized algorithms.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Erik Demaine&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture 9: Augmentation: Range Trees</title>
+      <link>/resources/lecture-9-augmentation-range-trees/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lecture-9-augmentation-range-trees/data.json</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; In this lecture, Professor Demaine covers the augmentation of data structures, updating common structures to store additional information.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; Erik Demaine&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lecture Videos</title>
+      <link>/video_galleries/lecture-videos/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/video_galleries/lecture-videos/data.json</guid>
+      <description>&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-1-course-overview-interval-scheduling/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/2P-yW7LQr08/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 1: Overview, Interval Scheduling&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-2-divide-conquer-convex-hull-median-finding/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/EzeYI7p9MjU/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 2: Divide &amp;amp; Conquer: Convex Hull, Median Finding&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-3-divide-conquer-fft/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/iTMn0Kt18tg/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 3: Divide &amp;amp; Conquer: FFT&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-4-divide-conquer-van-emde-boas-trees/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/hmReJCupbNU/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 4: Divide &amp;amp; Conquer: van Emde Boas Trees&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-5-amortization-amortized-analysis/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/3MpzavN3Mco/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 5: Amortization: Amortized Analysis&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-6-randomization-matrix-multiply-quicksort/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/cNB2lADK3_s/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 6: Randomization: Matrix Multiply, Quicksort&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-7-randomization-skip-lists/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/2g9OSRKJuzM/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 7: Randomization: Skip Lists&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-8-randomization-universal-perfect-hashing/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/z0lJ2k0sl1g/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 8: Randomization: Universal &amp;amp; Perfect Hashing&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-9-augmentation-range-trees/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/xVka6z1hu-I/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 9: Augmentation: Range Trees&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-10-dynamic-programming-advanced-dp/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/Tw1k46ywN6E/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 10: Dynamic Programming: Advanced DP&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-11-dynamic-programming-all-pairs-shortest-paths/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/NzgFUwOaoIw/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 11: Dynamic Programming: All-Pairs Shortest Paths&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-12-greedy-algorithms-minimum-spanning-tree/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/tKwnms5iRBU/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 12: Greedy Algorithms: Minimum Spanning Tree&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-13-incremental-improvement-max-flow-min-cut/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/VYZGlgzr_As/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 13: Incremental Improvement: Max Flow, Min Cut&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-14-incremental-improvement-matching/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/8C_T4iTzPCU/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 14: Incremental Improvement: Matching&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-15-linear-programming-lp-reductions-simplex/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/WwMz2fJwUCg/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 15: Linear Programming: LP, reductions, Simplex&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-16-complexity-p-np-np-completeness-reductions/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/eHZifpgyH_4/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 16: Complexity: P, NP, NP-completeness, Reductions&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-17-complexity-approximation-algorithms/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/MEz1J9wY2iM/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 17: Complexity: Approximation Algorithms&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-18-complexity-fixed-parameter-algorithms/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/4q-jmGrmxKs/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 18: Complexity: Fixed-Parameter Algorithms&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-19-synchronous-distributed-algorithms-symmetry-breaking/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/mUBmcbbJNf4/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 19: Synchronous Distributed Algorithms: Symmetry-Breaking. Shortest-Paths Spanning Trees&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-20-asynchronous-distributed-algorithms-shortest-paths-spanning-trees/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/EQjwWn-WrdI/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 20: Asynchronous Distributed Algorithms: Shortest-Paths Spanning Trees&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-21-cryptography-hash-functions/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/KqqOXndnvic/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 21: Cryptography: Hash Functions&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-22-cryptography-encryption/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/9TNI2wHmaeI/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 22: Cryptography: Encryption&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-23-cache-oblivious-algorithms-medians-matrices/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/CSqbjfCCLrU/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 23: Cache-Oblivious Algorithms: Medians &amp;amp; Matrices&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;mb-2 border-gray rounded video-gallery-card&#34;&gt;&#xA;  &lt;a class=&#34;video-link&#34; href=&#34;../../resources/lecture-24-cache-oblivious-algorithms-searching-sorting/index.html&#34;&gt;&#xA;    &lt;div class=&#34;inner-container&#34;&gt;&#xA;      &lt;div class=&#34;left-col&#34;&gt;&lt;img class=&#34;thumbnail&#34; src=&#34;https://img.youtube.com/vi/C6EWVBNCxsc/default.jpg&#34; alt=&#34;&#34; /&gt;&lt;/div&gt;&#xA;      &lt;div class=&#34;right-col&#34;&gt;&#xA;        &lt;h5 class=&#34;video-title&#34;&gt;Lecture 24: Cache-Oblivious Algorithms: Searching &amp;amp; Sorting&lt;/h5&gt;&#xA;      &lt;/div&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;</description>
+    </item>
+  </channel>
+</rss>

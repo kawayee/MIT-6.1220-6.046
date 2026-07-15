@@ -1,0 +1,418 @@
+
+{
+  "content": "<p>Video for Recitation 3 is not available.</p>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/recitation-1-divide-conquer-smarter-interval-scheduling-master-theorem-strassens-algorithm/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/09vU-wVwW3U/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Recitation 1: Divide &amp; Conquer: Smarter Interval Scheduling, Master Theorem, Strassen&#39;s Algorithm</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/recitation-2-b-trees/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/TOb1tuEZ2X4/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Recitation 2: B-trees</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/recitation-4-randomization-randomized-median/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/QPk8MUtq5yA/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Recitation 4: Randomization: Randomized Median</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/recitation-5-dynamic-programming-more-examples/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/krZI60lKPek/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Recitation 5: Dynamic Programming: More Examples</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/recitation-6-greedy-algorithms-more-examples/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/-QcPo_DWJk4/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Recitation 6: Greedy Algorithms: More Examples</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/recitation-7-incremental-improvement-applications-of-network-flow-matching/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/0CdxkgAjsDA/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Recitation 7: Incremental Improvement: Applications of Network Flow &amp; Matching</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/recitation-8-complexity-more-reductions/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/G7mqtB6npfE/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Recitation 8: Complexity: More Reductions</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/recitation-9-complexity-approximations/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/zM5MW5NKZJg/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Recitation 9: Complexity: Approximations</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/recitation-10-distributed-algorithms/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/w_-SX4vR53M/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Recitation 10: More Distributed Algorithms</h5>\n      </div>\n    </div>\n  </a>\n</div>\n<div class=\"mb-2 border-gray rounded video-gallery-card\">\n  <a class=\"video-link\" href=\"../../resources/recitation-11-cryptography-more-primitives/index.html\">\n    <div class=\"inner-container\">\n      <div class=\"left-col\"><img class=\"thumbnail\" src=\"https://img.youtube.com/vi/ZLOhV4XQ_tI/default.jpg\" alt=\"\" /></div>\n      <div class=\"right-col\">\n        <h5 class=\"video-title\">Recitation 11: Cryptography: More Primitives</h5>\n      </div>\n    </div>\n  </a>\n</div>\n\n\n",
+  "content_type": "video_gallery",
+  "description": "This section provides videos of the recitations sessions for the course.",
+  "draft": false,
+  "is_media_gallery": true,
+  "iscjklanguage": false,
+  "learning_resource_types": [
+    "Videos"
+  ],
+  "ocw_type": "CourseSection",
+  "title": "Recitation Videos",
+  "uid": "8c671299-aae3-6eba-669c-a13490c21dec",
+  "videos": [
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "127320647",
+      "file_type": "",
+      "image_metadata": {
+        "caption": "",
+        "credit": "",
+        "image-alt": ""
+      },
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Problem-solving Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Recitation Notes",
+      "optional_text": "Notes for [Recitation 1 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_recitation1) are available.",
+      "parent_title": "Recitation Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Recitation 1: Divide & Conquer: Smarter Interval Scheduling, Master Theorem, Strassen's Algorithm",
+      "uid": "de6daa14-b4c7-ffd3-995f-0ca7df7b5a9b",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_rec01_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/bde7094b1cd45ba296d7a181cd17c531_09vU-wVwW3U.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/09vU-wVwW3U/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/e476c627f9e1b70a400494b13702e59d_09vU-wVwW3U.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, divide & conquer, interval scheduling, master theorem, matrix mulitiplication, strassen's algorithm",
+        "youtube_id": "09vU-wVwW3U"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "73380613",
+      "file_type": "",
+      "image_metadata": {
+        "caption": "",
+        "credit": "",
+        "image-alt": ""
+      },
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Problem-solving Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Recitation Notes",
+      "optional_text": "Notes for [Recitation 2 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_recitation2) are available.",
+      "parent_title": "Recitation Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Recitation 2: B-trees",
+      "uid": "0aa6d231-8687-217d-3b33-2190d8d710e6",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_rec02_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/c6f8f06be91e53e888daa82fefd4d250_TOb1tuEZ2X4.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/TOb1tuEZ2X4/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/4c9519a7cf698e22a382a37c59371045_TOb1tuEZ2X4.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "2-3 tree, 6-046j-design-and-analysis-of-algorithms-spring-2015, b-tree, balanced binary search tree",
+        "youtube_id": "TOb1tuEZ2X4"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "93432869",
+      "file_type": "",
+      "image_metadata": {
+        "caption": "",
+        "credit": "",
+        "image-alt": ""
+      },
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Problem-solving Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Recitation Notes",
+      "optional_text": "Notes for [Recitation 4 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_recitation4) are available.",
+      "parent_title": "Recitation Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Recitation 4: Randomization: Randomized Median",
+      "uid": "ea756b22-2893-f308-5b77-3e01a5ad83b7",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_rec04_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/bbca509ba3d35bf998b4db086b83f3e9_QPk8MUtq5yA.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/QPk8MUtq5yA/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/87c41ed92e0b3e587cf394fff42784c3_QPk8MUtq5yA.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, randomized quicksort, randomized select",
+        "youtube_id": "QPk8MUtq5yA"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "122240098",
+      "file_type": "",
+      "image_metadata": {
+        "caption": "",
+        "credit": "",
+        "image-alt": ""
+      },
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Problem-solving Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Recitation Notes",
+      "optional_text": "Notes for [Recitation 5 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_recitation5) are available.",
+      "parent_title": "Recitation Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Recitation 5: Dynamic Programming: More Examples",
+      "uid": "4e74a898-50cd-47fb-0b8f-7b7e0fc2bf6b",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_rec05_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/906eaeb94f0d53039ca8f620430972da_krZI60lKPek.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/krZI60lKPek/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/25a49f173dc534bf565b38506f6a479d_krZI60lKPek.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, boolean parenthesization, dynamic programming",
+        "youtube_id": "krZI60lKPek"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "53922049",
+      "file_type": "",
+      "image_metadata": {
+        "caption": "",
+        "credit": "",
+        "image-alt": ""
+      },
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Problem-solving Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Recitation Notes",
+      "optional_text": "Notes for [Recitation 6 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_recitation6) are available.",
+      "parent_title": "Recitation Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Recitation 6: Greedy Algorithms: More Examples",
+      "uid": "19fe435a-ba2f-322a-4d0a-2193a3fd96bd",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_rec06_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/ac2b36a4e4f057d0b817d776e9cf5357_-QcPo_DWJk4.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/-QcPo_DWJk4/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/6530a6fd115ae08196e2fa6d7384b01e_-QcPo_DWJk4.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, greedy algorithm, process scheduling",
+        "youtube_id": "-QcPo_DWJk4"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "119703663",
+      "file_type": "",
+      "image_metadata": {
+        "caption": "",
+        "credit": "",
+        "image-alt": ""
+      },
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Problem-solving Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Recitation Notes",
+      "optional_text": "Notes for [Recitation 7 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_recitation7) are available.",
+      "parent_title": "Recitation Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Recitation 7: Incremental Improvement: Applications of Network Flow & Matching",
+      "uid": "faf5f000-ed69-bbf4-3966-64e6819bcccd",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_rec07_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/60e1b9754f445060802097a0e6e27338_0CdxkgAjsDA.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/0CdxkgAjsDA/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/463e10f01b568ea52209a8ca180ccd2e_0CdxkgAjsDA.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, bipartite vertex cover, edmonds-karp analysis, monotonicity lemma, network flow",
+        "youtube_id": "0CdxkgAjsDA"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "108638041",
+      "file_type": "",
+      "image_metadata": {
+        "caption": "",
+        "credit": "",
+        "image-alt": ""
+      },
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Problem-solving Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Recitation Notes",
+      "optional_text": "Notes for [Recitation 8 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_recitation8) are available.",
+      "parent_title": "Recitation Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Recitation 8: Complexity: More Reductions",
+      "uid": "ee6f3c27-0c10-d7b9-558d-51a2dca6fde3",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_rec08_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/63d0f9f9246457c482bf81299e04ba13_G7mqtB6npfE.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/G7mqtB6npfE/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/388be709efd841104a32e7076592f24e_G7mqtB6npfE.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, hamiltonian cycle, hamiltonian path, np-complete, vertex cover",
+        "youtube_id": "G7mqtB6npfE"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "76475186",
+      "file_type": "",
+      "image_metadata": {
+        "caption": "",
+        "credit": "",
+        "image-alt": ""
+      },
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Problem-solving Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Recitation Notes",
+      "optional_text": "Notes for [Recitation 9 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_recitation9) are available",
+      "parent_title": "Recitation Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Recitation 9: Complexity: Approximations",
+      "uid": "47bf456c-c4fc-de7f-e84c-45a4eb6c01e2",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_rec09_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/66388ec50c215cada1e6dd574995821d_zM5MW5NKZJg.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/zM5MW5NKZJg/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/c42c33c495bf76b56e4056991bf2908c_zM5MW5NKZJg.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, approximation algorithm, metric tsp, traveling salesman problem",
+        "youtube_id": "zM5MW5NKZJg"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "118079367",
+      "file_type": "",
+      "image_metadata": {
+        "caption": "",
+        "credit": "",
+        "image-alt": ""
+      },
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Problem-solving Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Recitation Notes",
+      "optional_text": "Notes for [Recitation 10 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_recitation10) are available.",
+      "parent_title": "Recitation Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Recitation 10: More Distributed Algorithms",
+      "uid": "b2a16007-4f73-ded4-9d58-e336f0d73981",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_rec10_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/d1b62acaa29b52008a5b218ff877cac0_w_-SX4vR53M.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/w_-SX4vR53M/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/462c34c9692137e774dc756162786d22_w_-SX4vR53M.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, asynchronous distributed algorithm, distributed algorithm, synchronous distributed algorithm",
+        "youtube_id": "w_-SX4vR53M"
+      }
+    },
+    {
+      "content_type": "resource",
+      "description": "",
+      "draft": false,
+      "end_time": "",
+      "file": null,
+      "file_size": "116702930",
+      "file_type": "",
+      "image_metadata": {
+        "caption": "",
+        "credit": "",
+        "image-alt": ""
+      },
+      "iscjklanguage": false,
+      "learning_resource_types": [
+        "Problem-solving Videos"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "ocw_type": "",
+      "optional_tab_title": "Recitation Notes",
+      "optional_text": "Notes for [Recitation 11 (PDF)](/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/mit6_046js15_recitation11) are available.",
+      "parent_title": "Recitation Videos",
+      "parent_type": "CourseSection",
+      "related_resources_text": "",
+      "resource_index_text": "",
+      "resourcetype": "Video",
+      "start_time": "",
+      "title": "Recitation 11: Cryptography: More Primitives",
+      "uid": "bacbfc28-8241-6b80-08c9-6c300030e6b1",
+      "video_files": {
+        "archive_url": "https://archive.org/download/MIT6.046JS15/MIT6_046JS15_rec11_300k.mp4",
+        "video_captions_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/e25b16ff93445cd5b473ba154c4933ea_ZLOhV4XQ_tI.vtt",
+        "video_thumbnail_file": "https://img.youtube.com/vi/ZLOhV4XQ_tI/default.jpg",
+        "video_transcript_file": "/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/286c129e521495051cb9a87e27d8870b_ZLOhV4XQ_tI.pdf"
+      },
+      "video_metadata": {
+        "video_tags": "6-046j-design-and-analysis-of-algorithms-spring-2015, cryptography, digital signature, merkle tree, message authentication code",
+        "youtube_id": "ZLOhV4XQ_tI"
+      }
+    }
+  ]
+}
+
